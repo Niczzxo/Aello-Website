@@ -123,9 +123,9 @@
     "version": "0.1.0-beta3"
   },
   "izzy": {
-    "version": "3.0.5",
-    "version_code": "20",
-    "apk_url": "https://apt.izzysoft.de/fdroid/repo/io.github.aedev.flow_20.apk",
+    "version": "3.1.0",
+    "version_code": "21",
+    "apk_url": "https://apt.izzysoft.de/fdroid/repo/io.github.aedev.flow_21.apk",
     "page_url": "https://apt.izzysoft.de/packages/io.github.aedev.flow"
   },
   "extension": {
